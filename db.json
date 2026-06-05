@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ana García",
+      "email": "manager@test.com",
+      "password": "123456",
+      "role": "manager"
+    },
+    {
+      "id": 2,
+      "name": "Carlos López",
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "collaborator"
+    },
+    {
+      "id": 3,
+      "name": "María Torres",
+      "email": "maria@test.com",
+      "password": "123456",
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesign",
+      "description": "Rediseño completo del sitio web corporativo con nueva identidad visual",
+      "status": "In Progress",
+      "assignedTo": 2,
+      "createdAt": "2025-01-15",
+      "responsible": "Carlos López"
+    },
+    {
+      "id": 2,
+      "name": "Mobile App v2",
+      "description": "Segunda versión de la aplicación móvil con nuevas funcionalidades",
+      "status": "Pending",
+      "assignedTo": 3,
+      "createdAt": "2025-02-01",
+      "responsible": "María Torres"
+    },
+    {
+      "id": 3,
+      "name": "API Integration",
+      "description": "Integración con servicios externos de pago y logística",
+      "status": "Completed",
+      "assignedTo": 2,
+      "createdAt": "2025-01-10",
+      "responsible": "Carlos López"
+    },
+    {
+      "id": 4,
+      "name": "Dashboard Analytics",
+      "description": "Panel de análisis de datos para toma de decisiones gerenciales",
+      "status": "In Progress",
+      "assignedTo": 3,
+      "createdAt": "2025-03-01",
+      "responsible": "María Torres"
+    }
+  ]
+}
